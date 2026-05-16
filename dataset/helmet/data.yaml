@@ -1,0 +1,7 @@
+names:
+- helmet
+- no_helmet
+nc: 2
+path: C:\Users\aakas\OneDrive\Desktop\HELMET_PROJECT\dataset\helmet
+train: train/images
+val: valid/images

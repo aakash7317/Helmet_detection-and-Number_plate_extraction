@@ -1,0 +1,6 @@
+names:
+- number_plate
+nc: 1
+path: C:\Users\aakas\OneDrive\Desktop\HELMET_PROJECT\dataset\license_plate
+train: train/images
+val: valid/images
