@@ -9,3 +9,4 @@ torch>=2.0.0
 torchvision>=0.15.0
 werkzeug>=3.0.0
 easyocr>=1.7.0
+gunicorn>=21.2.0
